@@ -1,0 +1,12 @@
+{
+  "name": "koora-qzz-proxy",
+  "version": "1.0.0",
+  "description": "beIN Max 1 (966) proxy for Koora Qzz",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
